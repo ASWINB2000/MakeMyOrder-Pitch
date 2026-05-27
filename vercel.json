@@ -1,0 +1,15 @@
+{
+  "rewrites": [{ "source": "/", "destination": "/Old School Pitch.html" }],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=3600" }]
+    },
+    {
+      "source": "/OldSkool-MakeMyOrder-Pitch.pdf",
+      "headers": [
+        { "key": "Content-Disposition", "value": "attachment; filename=\"OldSkool-MakeMyOrder-Pitch.pdf\"" }
+      ]
+    }
+  ]
+}
